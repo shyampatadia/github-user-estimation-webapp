@@ -1828,5 +1828,11 @@
     "frontier_id": 370447061,
     "estimated_total": 308133240,
     "daily_new_ids": 150549
+  },
+  {
+    "date": "2026-12-18",
+    "frontier_id": 370509043,
+    "estimated_total": 308186825,
+    "daily_new_ids": 61982
   }
 ]
