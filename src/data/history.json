@@ -1918,5 +1918,11 @@
     "frontier_id": 376492644,
     "estimated_total": 313359798,
     "daily_new_ids": 125025
+  },
+  {
+    "date": "2027-01-02",
+    "frontier_id": 376594858,
+    "estimated_total": 313448165,
+    "daily_new_ids": 102214
   }
 ]
